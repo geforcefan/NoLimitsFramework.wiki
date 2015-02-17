@@ -12,3 +12,5 @@ Feel free to discover the NoLimitsFramework wiki. I hope you will find an easy s
 
 ## Animation
 * [Basic animation](https://github.com/geforcefan/NoLimitsFramework/wiki/3.-Basic-animation)
+* [Advanced animation](https://github.com/geforcefan/NoLimitsFramework/wiki/Advanced-Animation)
+
