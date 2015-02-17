@@ -71,32 +71,32 @@ Please don´t forget to import the classes.
 
 ## Final code
 
-import com.nolimitsframework.*;
-import com.nolimitsframework.trigger.*;
-import com.nolimitsframework.animation.*;
-import com.nolimitsframework.easing.*;
-import com.nolimitsframework.scenery.*;
+    import com.nolimitsframework.*;
+    import com.nolimitsframework.trigger.*;
+    import com.nolimitsframework.animation.*;
+    import com.nolimitsframework.easing.*;
+    import com.nolimitsframework.scenery.*;
 
-public class ExpditionGefore extends FrameworkScript {
-    public void init() {
-        Animation Door1 = new Animation("Scenery: House, Door1");
-        Animation Door2 = new Animation("Scenery: House, Door2");
-        
-        Door1.addAnimation(SceneryObject.PROPERTY_ROTATION_Y, Math.toRadians(90.0f), 0.0f, 2.0f, Easing.ELASTIC_IN_OUT);
-        Door1.addAnimation(SceneryObject.PROPERTY_ROTATION_Y, Math.toRadians(0.0f), 2.0f, 4.0f, Easing.ELASTIC_IN_OUT);
-        
-        Door2.addAnimation(SceneryObject.PROPERTY_ROTATION_Y, Math.toRadians(90.0f), 0.0f, 2.0f, Easing.ELASTIC_IN_OUT);
-        Door2.addAnimation(SceneryObject.PROPERTY_ROTATION_Y, Math.toRadians(0.0f), 2.0f, 4.0f, Easing.ELASTIC_IN_OUT);
-        
-        Timeline DoorTimeline = new Timeline();
+    public class ExpditionGefore extends FrameworkScript {
+        public void init() {
+            Animation Door1 = new Animation("Scenery: House, Door1");
+            Animation Door2 = new Animation("Scenery: House, Door2");
 
-        DoorTimeline.addAnimation(Door1);
-        DoorTimeline.addAnimation(Door2);
+            Door1.addAnimation(SceneryObject.PROPERTY_ROTATION_Y, Math.toRadians(90.0f), 0.0f, 2.0f, Easing.ELASTIC_IN_OUT);
+            Door1.addAnimation(SceneryObject.PROPERTY_ROTATION_Y, Math.toRadians(0.0f), 2.0f, 4.0f, Easing.ELASTIC_IN_OUT);
 
-        setLabel("openDoor", 0.0f, 2.0f);
-        setLabel("closeDoor", 2.0f, 4.0f);
+            Door2.addAnimation(SceneryObject.PROPERTY_ROTATION_Y, Math.toRadians(90.0f), 0.0f, 2.0f, Easing.ELASTIC_IN_OUT);
+            Door2.addAnimation(SceneryObject.PROPERTY_ROTATION_Y, Math.toRadians(0.0f), 2.0f, 4.0f, Easing.ELASTIC_IN_OUT);
 
-        TriggerManager.addTrigger("ExepeditionGeforce, triggerOpenDoor", DoorTimeline, "openDoor");
-        TriggerManager.addTrigger("ExepeditionGeforce, triggerCloseDoor", DoorTimeline, "closeDoor");
+            Timeline DoorTimeline = new Timeline();
+
+            DoorTimeline.addAnimation(Door1);
+            DoorTimeline.addAnimation(Door2);
+
+            setLabel("openDoor", 0.0f, 2.0f);
+            setLabel("closeDoor", 2.0f, 4.0f);
+
+            TriggerManager.addTrigger("ExepeditionGeforce, triggerOpenDoor", DoorTimeline, "openDoor");
+            TriggerManager.addTrigger("ExepeditionGeforce, triggerCloseDoor", DoorTimeline, "closeDoor");
+        }
     }
-}
