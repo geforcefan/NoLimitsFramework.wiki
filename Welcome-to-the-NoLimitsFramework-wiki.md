@@ -5,10 +5,10 @@ Feel free to discover the NoLimitsFramework wiki. I hope you will find an easy s
 # Quick navigation
 
 ## Getting Started
-* [https://github.com/geforcefan/NoLimitsFramework/wiki/1.-Getting-Started](Getting Started)
+* [Getting Started](https://github.com/geforcefan/NoLimitsFramework/wiki/1.-Getting-Started)
 
 ## Block scripting
-* [https://github.com/geforcefan/NoLimitsFramework/wiki/2.-Basic-block-scripting](Basic block scripting)
+* [Basic block scripting](https://github.com/geforcefan/NoLimitsFramework/wiki/2.-Basic-block-scripting)
 
 ## Animation
-* [https://github.com/geforcefan/NoLimitsFramework/wiki/3.-Basic-animation](Basic animation)
+* [Basic animation](https://github.com/geforcefan/NoLimitsFramework/wiki/3.-Basic-animation)
