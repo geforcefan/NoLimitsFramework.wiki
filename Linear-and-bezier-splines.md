@@ -44,4 +44,8 @@ Okay. let me explain those arguments.
 
 * ***division***: Subdivisions. Given in length. For example: add point every 0.1 meters. Can this be called sample rate? I don´t know, but I guess you got me.
 
+Of course you can use methods like
+
+	Vector3f point = someSplinePath.getOffsetByLength(10.0f);
+
 Further wiki articles will teach you how to use splines powerful.
