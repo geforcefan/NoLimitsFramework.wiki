@@ -100,3 +100,51 @@ Please don´t forget to import the classes.
             TriggerManager.addTrigger("ExepeditionGeforce, triggerCloseDoor", DoorTimeline, "closeDoor");
         }
     }
+
+## Something cool
+
+If you want to have a clean code, I would suggest to create a class which extends ***Timeline***. In this case, I would create a class named ***House***. Usually I am creating a folder inside ***CoasterScripts*** called ***objects***. Our final code would end up for ***HouseObject.nlvm*** in:
+
+    package objects;
+    
+    import com.nolimitsframework.*;
+    import com.nolimitsframework.trigger.*;
+    import com.nolimitsframework.animation.*;
+    import com.nolimitsframework.easing.*;
+    import com.nolimitsframework.scenery.*;
+
+    public class HouseObject extends Timeline {
+        public void HouseObject() {
+            Animation Door1 = new Animation("Scenery: House, Door1");
+            Animation Door2 = new Animation("Scenery: House, Door2");
+
+            Door1.addAnimation(SceneryObject.PROPERTY_ROTATION_Y, Math.toRadians(90.0f), 0.0f, 2.0f, Easing.ELASTIC_IN_OUT);
+            Door1.addAnimation(SceneryObject.PROPERTY_ROTATION_Y, Math.toRadians(0.0f), 2.0f, 4.0f, Easing.ELASTIC_IN_OUT);
+
+            Door2.addAnimation(SceneryObject.PROPERTY_ROTATION_Y, Math.toRadians(90.0f), 0.0f, 2.0f, Easing.ELASTIC_IN_OUT);
+            Door2.addAnimation(SceneryObject.PROPERTY_ROTATION_Y, Math.toRadians(0.0f), 2.0f, 4.0f, Easing.ELASTIC_IN_OUT);
+
+            addAnimation(Door1);
+            addAnimation(Door2);
+
+            setLabel("openDoor", 0.0f, 2.0f);
+            setLabel("closeDoor", 2.0f, 4.0f);
+        }
+    }
+
+And in your main coaster script, you have to instantiate the HouseObject and connect there your coaster triggers:
+
+
+	import com.nolimitsframework.*;
+	import objects.*;
+
+	public class ExpeditionGeforce extends FrameworkScript {
+		public void init() {
+			HouseObject house = new HouseObject();
+		
+			TriggerManager.addTrigger("ExepeditionGeforce, triggerOpenDoor", house, "openDoor");
+			TriggerManager.addTrigger("ExepeditionGeforce, triggerCloseDoor", house, "closeDoor");
+		}
+	}
+
+Well, this is how to keep everything clean.
