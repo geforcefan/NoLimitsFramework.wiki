@@ -17,3 +17,7 @@ Feel free to discover the NoLimitsFramework wiki. I hope you will find an easy s
 # Splines
 
 * [Linear and bezier splines](https://github.com/geforcefan/NoLimitsFramework/wiki/Linear-and-bezier-splines)
+
+# Constraints
+
+* [Align to spline](https://github.com/geforcefan/NoLimitsFramework/wiki/Align-to-spline-constraint)
