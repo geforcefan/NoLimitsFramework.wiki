@@ -48,4 +48,6 @@ Of course you can use methods like
 
 	Vector3f point = someSplinePath.getOffsetByLength(10.0f);
 
+for this type of spline.
+
 Further wiki articles will teach you how to use splines powerful.
