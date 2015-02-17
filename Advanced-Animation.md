@@ -103,7 +103,7 @@ Please don´t forget to import the classes.
 
 ## Something cool
 
-If you want to have a clean code, I would suggest to create a class which extends ***Timeline***. In this case, I would create a class named ***House***. Usually I am creating a folder inside ***CoasterScripts*** called ***objects***. Our final code would end up for ***HouseObject.nlvm*** in:
+If you want to have a clean code, I would suggest to create a class which extends ***Timeline***. In this case, I would create a class named ***HouseObject***. Usually I am creating a folder inside ***CoasterScripts*** called ***objects***. Our final code would end up for ***HouseObject.nlvm*** in:
 
     package objects;
     
