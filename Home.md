@@ -14,3 +14,6 @@ Feel free to discover the NoLimitsFramework wiki. I hope you will find an easy s
 * [Basic animation](https://github.com/geforcefan/NoLimitsFramework/wiki/3.-Basic-animation)
 * [Advanced animation](https://github.com/geforcefan/NoLimitsFramework/wiki/Advanced-Animation)
 
+# Splines
+
+* [Linear and bezier splines](https://github.com/geforcefan/NoLimitsFramework/wiki/Linear-and-bezier-splines)
