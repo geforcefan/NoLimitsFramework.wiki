@@ -36,12 +36,12 @@ But lets move to the important part, the construction of the class.
 
 Okay. let me explain those arguments.
 
-* startOrigin: This is a Vector3f value, basically its the position where your spline should begin. For example if you want to catch the spline for lift, just take the coordinates of the first vertex of your lift.
+* ***startOrigin***: This is a Vector3f value, basically its the position where your spline should begin. For example if you want to catch the spline for lift, just take the coordinates of the first vertex of your lift.
 
-* length: Length of your spline. You can just set triggers on your no limits editor, double click on it, and read out the offset. If you use two triggers, just take the difference of both offsets, and well, that is your spline length.
+* ***length***: Length of your spline. You can just set triggers on your no limits editor, double click on it, and read out the offset. If you use two triggers, just take the difference of both offsets, and well, that is your spline length.
 
-* backward: Generate the spline backward? In most cases false
+* ***backward***: Generate the spline backward? In most cases false
 
-* division: Subdivisions. Given in length. For example: add point every 0.1 meters. Can this be called sample rate? I don´t know, but I guess you got me.
+* ***division***: Subdivisions. Given in length. For example: add point every 0.1 meters. Can this be called sample rate? I don´t know, but I guess you got me.
 
 Further wiki articles will teach you how to use splines powerful.
