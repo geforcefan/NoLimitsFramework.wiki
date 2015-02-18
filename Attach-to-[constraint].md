@@ -11,7 +11,7 @@ You might have something like
 And now you want to add a **Sphere1** on it.
 
     SceneryObject Sphere1 = new SceneryObject("Sphere1")
-    Sphere1.attachConstraint(new AttachTo(Cube1));
+    Sphere1.attachConstraint(new AttachTo(Cube1.getObject()));
 
 Well that's it. Let me explain you the both arguments ***new AttachTo(Object, Tangential)*** takes.
 
