@@ -4,6 +4,4 @@ You have to bring some knowledge in creating 3d models and plenty experience in 
 
 # Introduction
 
-In the first step, 
-
-Work....
+First, prepare your track if you don't have a track path already. This time, I am going to show some pictures.
