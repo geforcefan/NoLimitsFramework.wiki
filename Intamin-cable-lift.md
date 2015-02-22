@@ -1,7 +1,27 @@
-Its time for something interesting with an actual usable result. I am talking of making a cable lift for our coasters.
+    import com.nolimitsframework.*;
+    import com.nolimitsframework.block.*;
+    import com.nolimitsframework.spline.*;
+    import com.nolimitsframework.objects.*;
 
-You have to bring some knowledge in creating 3d models and plenty experience in scripting. And probably you should brew coffee, get some cigarets and patience. Very important...
+    import nlvm.math3d.*;
 
-# Introduction
+    public class Coaster extends FrameworkScript {
+        public void init() {
+            BlockManager cBlockManager = new BlockManager();
 
-First, prepare your track if you don't have a track path already. This time, I am going to show some pictures.
+            BlockRegularStation Station = new BlockRegularStation("Station");
+            TrackSpline CatchCarPath = new TrackSpline(new Vector3f(-33.6625f, 28.6205f, -46.9204f), 135.044f, true, 0.05f);
+
+            IntaminCableLift CableLift = new IntaminCableLift("CatchCar, CC_", CatchCarPath);
+            Station.attachObject(CableLift);
+
+            CableLift.attachCable("CatchCarCableBottom, Cable_", 0.5f, false);
+            CableLift.attachCable("CatchCarTop1, Cable_", 0.5f, true);
+            CableLift.attachCable("CatchCarTop2, Cable_", 0.5f, true);
+
+            cBlockManager.setBlock(Station);
+            cBlockManager.setBlock(new BlockRegularLift("Lift"));
+            cBlockManager.setBlock(new BlockRegularBrake("Brake1"));
+            cBlockManager.setBlock(new BlockRegularBrake("Brake2"));
+        }
+    }
