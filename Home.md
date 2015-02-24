@@ -16,7 +16,7 @@ Feel free to discover the NoLimitsFramework wiki. I hope you will find an easy s
 
 ## Sound
 
-[Quick example how to use and trigger sounds](https://github.com/geforcefan/NoLimitsFramework/wiki/Quick-example-how-to-use-and-trigger-sounds)
+* [Quick example how to use and trigger sounds](https://github.com/geforcefan/NoLimitsFramework/wiki/Quick-example-how-to-use-and-trigger-sounds)
 
 # Splines
 
