@@ -1,4 +1,4 @@
-### Brief example how to use and trigger sounds
+### Quick example how to use and trigger sounds
 
         import com.nolimitsframework.sound.*;
         import com.nolimitsframework.trigger.*;
