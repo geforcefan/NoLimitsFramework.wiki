@@ -29,7 +29,9 @@ Now you can call
 
 Now your ***Cube*** is aligned to the ***someSplinePath***. The interesting part is, you can animate your cube to run along the spline. If you didn´t read the article about animations, just visit the [basics of animations](https://github.com/geforcefan/NoLimitsFramework/wiki/3.-Basic-animation).
 
-	Animation AlignToSplineAnimation = new Animation(alignToSomeSplinePath);
+	Animation AlignToSplineAnimation = new Animation();
+	AlignToSplineAnimation.setObject(alignToSomeSplinePath);
+
 	AlignToSplineAnimation.addAnimation(AlignToSpline.PROPERTY_POSITION_ABSOLUTE_POSITION, 10.0f, 0.0f, 5.0f, Easing.ELASTIC_IN_OUT);
 
 This will give you an animation for your spline to move along the spline until the 10th meter is reached in 5 seconds.
