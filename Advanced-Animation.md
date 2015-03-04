@@ -113,8 +113,8 @@ If you want to have a clean code, I would suggest to create a class which extend
     import com.nolimitsframework.easing.*;
     import com.nolimitsframework.scenery.*;
 
-    public class HouseObject extends Timeline {
-        public void HouseObject() {
+    public class HouseObject extends Timeline implements Triggerable{
+        public HouseObject() {
             Animation Door1 = new Animation("Scenery: House, Door1");
             Animation Door2 = new Animation("Scenery: House, Door2");
 
