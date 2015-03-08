@@ -93,8 +93,8 @@ Please don´t forget to import the classes.
             DoorTimeline.addAnimation(Door1);
             DoorTimeline.addAnimation(Door2);
 
-            setLabel("openDoor", 0.0f, 2.0f);
-            setLabel("closeDoor", 2.0f, 4.0f);
+            DoorTimeline.setLabel("openDoor", 0.0f, 2.0f);
+            DoorTimeline.setLabel("closeDoor", 2.0f, 4.0f);
 
             TriggerManager.addTrigger("ExepeditionGeforce, triggerOpenDoor", DoorTimeline, "openDoor");
             TriggerManager.addTrigger("ExepeditionGeforce, triggerCloseDoor", DoorTimeline, "closeDoor");
